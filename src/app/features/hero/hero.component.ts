@@ -22,7 +22,7 @@ import { PERSONAL_INFO } from '../../shared/data/portfolio-data';
 
           <!-- Main Headline with Golden Highlight -->
           <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl text-slate-900 leading-[1.15] tracking-tight">
-            I'm <span class="text-sun-500 underline decoration-sun-400 decoration-4 underline-offset-8">Kaleeswaran Irulya</span>, <br>
+            I'm <span class="text-sun-500 underline decoration-sun-400 decoration-4 underline-offset-8">Kaleeswaran Irulaiya</span>, <br>
             Java Full Stack Engineer.
           </h1>
 
